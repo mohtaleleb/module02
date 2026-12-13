@@ -1,0 +1,14 @@
+ITEM 1: Spacious Family Refrigerator
+
+- Description: A practical refrigerator with plenty of storage space for food and drinks. Ideal for everyday family use.
+- Price: 250 JOD
+
+ITEM 2: Comfortable Sofa Set — Great Deal!
+
+- Description: A comfortable sofa set suitable for a living room. Perfect for relaxing and welcoming guests.
+- Price: 300 JOD
+
+ITEM 3: Compact Microwave — Kitchen Essential
+
+- Description: A practical microwave for heating food and drinks quickly. Suitable for everyday kitchen use.
+- Price: 40 JOD

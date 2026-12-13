@@ -1,0 +1,51 @@
+FRACTIONS — FIVE-QUESTION QUIZ
+
+QUESTION 1
+
+Question: A pizza has 8 equal slices. You eat 3 slices. What fraction did you eat?
+
+AI's answer: 3/8.
+
+Check: ✅ Correct.
+
+QUESTION 2
+
+Question: Complete the missing number: 1/2 = ?/4.
+
+AI's answer: 3/4.
+
+Check: ❌ Wrong → Correction: The correct answer is 2/4 because 1/2 and 2/4 represent the same amount.
+
+QUESTION 3
+
+Question: You have 12 marbles. You give 1/4 of them to your friend. How many marbles do you give?
+
+AI's answer: 3 marbles.
+
+Check: ✅ Correct.
+
+QUESTION 4
+
+Question: Which fraction is equivalent to 2/6?
+
+A. 1/3
+B. 1/2
+C. 2/3
+
+AI's answer: B. 1/2.
+
+Check: ❌ Wrong → Correction: The correct answer is A. 1/3 because 2/6 can be simplified by dividing the numerator and denominator by 2.
+
+QUESTION 5
+
+Question: Calculate 1/3 + 1/3.
+
+AI's answer: 2/3.
+
+Check: ✅ Correct.
+
+FINAL RESULT
+
+3 correct answers and 2 incorrect answers.
+
+The incorrect answers were corrected, and all five questions were checked using basic fraction rules.

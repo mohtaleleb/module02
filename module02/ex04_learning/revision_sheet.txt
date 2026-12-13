@@ -1,0 +1,31 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+
+A fraction is a part of a whole.
+
+It has two important parts:
+
+- Numerator: The top number. It tells us how many parts we have.
+- Denominator: The bottom number. It tells us how many equal parts the whole is divided into.
+
+For example, in 3/4:
+- 3 is the numerator.
+- 4 is the denominator.
+
+AN EVERYDAY EXAMPLE
+
+Imagine a pizza divided into 4 equal slices.
+
+- If you eat 1 slice, you eat 1/4.
+- If you eat 2 slices, you eat 2/4.
+- If you eat all 4 slices, you eat 4/4, which equals one whole pizza.
+
+REMEMBER
+
+- The top number is the numerator.
+- The bottom number is the denominator.
+- The parts must be equal in size.
+- 1/2 and 2/4 represent the same amount.
+- When denominators are the same, compare the top numbers.
+- When adding fractions with the same denominator, add the top numbers and keep the bottom number the same.

@@ -1,0 +1,102 @@
+FAMILY SPENDING ANALYSIS & MAGRATHEA BUDGET
+
+1. SPENDING BY CATEGORY
+
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|---|---:|---:|---:|---:|
+| Housing (Rent) | 2,050.00 | 2,050.00 | 2,050.00 | 6,150.00 |
+| Food & Groceries | 570.95 | 847.60 | 578.60 | 1,997.15 |
+| Transport | 224.40 | 268.80 | 224.40 | 717.60 |
+| Leisure & Entertainment | 232.00 | 304.00 | 72.00 | 608.00 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Utilities (Electricity) | 95.40 | 102.10 | 88.60 | 286.10 |
+| Telecom | 85.00 | 85.00 | 85.00 | 255.00 |
+| Education | 0.00 | 38.90 | 197.60 | 236.50 |
+| Subscriptions | 35.97 | 35.97 | 68.96 | 140.90 |
+| Fitness | 45.00 | 45.00 | 45.00 | 135.00 |
+| Moving Expenses | 0.00 | 0.00 | 54.90 | 54.90 |
+| Health (Pharmacy) | 23.80 | 0.00 | 15.40 | 39.20 |
+| TOTAL | 3,496.52 | 3,911.37 | 3,614.46 | 11,022.35 |
+
+
+2. ANOMALIES
+
+| Date | Label | Amount (€) | Problem |
+|---|---|---:|---|
+| 3 months ago – Day 12 | DD STREAMGALAXY | -12.99 (twice) | Two identical subscription payments on the same day. Possible duplicate charge; verify whether both accounts are necessary. |
+| 2 months ago – Day 12 | DD STREAMGALAXY | -12.99 (twice) | The same two identical subscription payments appear again. |
+| 2 months ago – Day 14 | CARD HYPERION SUPERMARKET | -132.40 (twice) | Two identical supermarket payments on the same day. Possible duplicate transaction; check receipts. |
+
+Additional observations:
+
+- StreamGalaxy charges increased from two payments of €12.99 to payments of €15.99 and €12.99 in the last month.
+- Galactic Prime introduced a new monthly subscription charge of €29.99 in the last month. Verify whether it is necessary.
+- Zaphod Fitness Club continued charging €45 in all three months, including the last month. It should be reviewed after relocation.
+
+Note: These transactions are potential anomalies, not confirmed errors. They should be checked against receipts and subscription accounts.
+
+
+3. SAVINGS
+
+| Saving | Calculation | Gain over a year (€) |
+|---|---|---:|
+| Lower Rent | (€2,050 - €1,650) × 12 | 4,800 |
+| Cancel Light City Parking | €60 × 12 | 720 |
+| Cancel Light City Transport Pass X2 | €96 × 12 | 1,152 |
+| Cancel Zaphod Fitness Club | €45 × 12 | 540 |
+| TOTAL | €601 × 12 | 7,212 |
+
+Note: Parking, transport passes and fitness savings depend on cancelling these services after relocation and not replacing them with equivalent expenses.
+
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
+| Item | Monthly amount (€) | Comment |
+|---|---:|---|
+| Rent | 1,650.00 | New rent, including charges |
+| Electricity | 95.37 | Average of previous three months |
+| Home Insurance | 42.00 | Existing policy |
+| Home Contents Insurance | 38.00 | Existing policy |
+| Spacecar Insurance | 54.00 | Existing policy |
+| Broadband | 35.00 | Existing plan |
+| Mobile Plans X2 | 50.00 | Two mobile plans |
+| Food & Groceries | 665.72 | Average of previous three months |
+| Fuel | 83.20 | Average of previous three months |
+| StreamGalaxy | 26.98 | Average of actual charges over three months |
+| Babel Music Family | 9.99 | Existing subscription |
+| Galactic Prime | 29.99 | Latest monthly subscription charge; assumed to continue |
+| Education | 78.83 | Average of previous three months |
+| Health (Pharmacy) | 13.07 | Average of previous three months |
+| Leisure & Entertainment | 202.67 | Average of previous three months |
+| Light City Parking | 0.00 | Removed after relocation |
+| Light City Transport Pass X2 | 0.00 | Removed after relocation |
+| Zaphod Fitness Club | 0.00 | Assumed cancelled after relocation |
+| Moving Expenses | 0.00 | One-time expense, excluded |
+| TOTAL | 3,074.81 | Estimated monthly expenses |
+
+
+MONTHLY FINANCIAL SUMMARY
+
+| Item | Amount (€) | Comment |
+|---|---:|---|
+| Monthly Family Income | 6,000.00 | Combined salaries (€2,600 + €3,400) |
+| Monthly Expenses | 3,074.81 | Estimated Magrathea budget |
+| Monthly Balance | 2,925.19 | Remaining income |
+| Annual Balance | 35,102.28 | Estimated annual remaining income |
+
+
+CONCLUSION
+
+The analysis of the three-month bank statements shows that the family spent a total of €11,022.35, while receiving a combined monthly income of €6,000.
+
+Moving to Magrathea will reduce the monthly rent from €2,050 to €1,650, saving €400 per month.
+
+Cancelling unnecessary Light City services, including parking, transport passes and the fitness club, could generate additional savings of €201 per month.
+
+The estimated monthly budget in Magrathea is €3,074.81, leaving approximately €2,925.19 from the family's monthly income.
+
+The family could potentially save €7,212 annually through the rent reduction and cancellation of unnecessary services.
+
+The estimated annual remaining income is €35,102.28, assuming that income and expenses remain stable.
+
+Note: The new budget is based on actual spending averages and the new rent provided. It assumes that Light City parking, transport passes and fitness services will be cancelled. Subscription charges and possible duplicate transactions should be verified before making final decisions.
